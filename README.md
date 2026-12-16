@@ -2,9 +2,9 @@
 
 ## Informations étudiant
 
-- **Nom et Prénoms** : `[À compléter]`
-- **Filière** : `[À compléter]`
-- **Groupe** : `[À compléter]`
+- **Nom et Prénoms** : `DEA YASSETA PAUL PHINEE`
+- **Filière** : `L3-MIAGE`
+- **Groupe** : `G1`
 - **Lien GitHub** : https://github.com/OmenP007/td-flutter-boutique
 - **Email de dépôt** : `r4gamia@gmail.com`
 
